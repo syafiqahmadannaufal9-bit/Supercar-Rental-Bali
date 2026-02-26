@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anam Automobili | Sewa Supercar Premium di Bali</title>
+    <meta name="description"
+        content="Sewa supercar mewah Lamborghini, Ferrari, Porsche, dan McLaren untuk pengalaman tak terlupakan di Denpasar, Bali. Harga transparan, layanan 24/7.">
+    <!-- Fonts: Inter for UI, Playfair Display for Headings -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Icons (Lucide) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-bold">Anam</span> Automobili
+            </a>
+            <nav class="nav-links">
+                <a href="#hero">Beranda</a>
+                <a href="#catalog">Katalog</a>
+                <a href="#about">Tentang Kami</a>
+                <a href="#contact">Kontak</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="#catalog" class="btn btn-outline btn-sm">Sewa Sekarang</a>
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobile-menu">
+        <div class="mobile-menu-header">
+            <a href="#" class="logo">
+                <span class="logo-bold">Anam</span> Automobili
+            </a>
+            <button class="close-menu-btn" id="close-menu-btn" aria-label="Close menu">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+        <nav class="mobile-nav-links">
+            <a href="#hero" class="mobile-link">Beranda</a>
+            <a href="#catalog" class="mobile-link">Katalog</a>
+            <a href="#about" class="mobile-link">Tentang Kami</a>
+            <a href="#contact" class="mobile-link">Kontak</a>
+            <a href="#catalog" class="btn btn-primary" style="margin-top: 1rem; text-align: center;">Sewa Sekarang</a>
+        </nav>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title fade-up delay-1">Kuasai Jalanan dengan <span class="text-gold">Kecepatan &
+                            Kemewahan</span></h1>
+                    <p class="hero-subtitle fade-up delay-2">Menyediakan armada supercar paling eksklusif di Denpasar.
+                        Rasakan sensasi berkendara tanpa batas di Pulau Dewata. Pilih kebanggaan Anda hari ini.</p>
+                    <div class="hero-cta fade-up delay-3">
+                        <a href="#catalog" class="btn btn-primary btn-lg">Lihat Koleksi</a>
+                        <a href="#about" class="btn btn-outline btn-lg">Kenali Kami</a>
+                    </div>
+                </div>
+                <div class="hero-img-wrapper fade-in delay-2">
+                    <img src="assets/LP.jpeg" alt="Ferrari super car" class="hero-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Features / Kenapa Kami -->
+        <section id="features" class="features section-padding">
+            <div class="container">
+                <div class="section-header text-center fade-in">
+                    <span class="subtitle">Keunggulan Kami</span>
+                    <h2>Mengapa Memilih Anam Automobili?</h2>
+                    <p>Standar pelayanan tertinggi untuk kepuasan berkendara yang tidak akan Anda lupakan.</p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card fade-up">
+                        <div class="icon-box">
+                            <i data-lucide="car"></i>
+                        </div>
+                        <h3>Armada Terawat</h3>
+                        <p>Setiap kendaraan melewati inspeksi ketat sebelum diserahkan, memastikan performa dan
+                            kebersihan maksimal.</p>
+                    </div>
+                    <div class="feature-card fade-up delay-1">
+                        <div class="icon-box">
+                            <i data-lucide="shield-check"></i>
+                        </div>
+                        <h3>Harga Transparan</h3>
+                        <p>Tidak ada biaya tersembunyi. Asuransi komprehensif termasuk dalam setiap paket penyewaan.</p>
+                    </div>
+                    <div class="feature-card fade-up delay-2">
+                        <div class="icon-box">
+                            <i data-lucide="map-pin"></i>
+                        </div>
+                        <h3>Pengiriman Fleksibel</h3>
+                        <p>Kami antar langsung ke villa, hotel, atau bandara Ngurah Rai sesuai dengan permintaan Anda.
+                        </p>
+                    </div>
+                    <div class="feature-card fade-up delay-3">
+                        <div class="icon-box">
+                            <i data-lucide="clock"></i>
+                        </div>
+                        <h3>Dukungan 24/7</h3>
+                        <p>Tim profesional kami siap membantu Anda kapan pun selama masa penyewaan berlangsung.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Catalog Section -->
+        <section id="catalog" class="catalog section-padding bg-light">
+            <div class="container">
+                <div class="section-header fade-in">
+                    <span class="subtitle">Koleksi Eksklusif</span>
+                    <div class="header-split">
+                        <h2>Pilih Kendaraan Impian Anda</h2>
+                        <a href="#contact" class="btn btn-outline">Reservasi Custom</a>
+                    </div>
+                </div>
+
+                <div class="catalog-grid">
+                    <!-- Car 1 -->
+                    <div class="car-card fade-up">
+                        <div class="car-img-wrapper">
+                            <img src="assets/svj.jpeg" alt="Lamborghini Aventador SVJ" class="car-img">
+                            <div class="car-badge">Populer</div>
+                        </div>
+                        <div class="car-content">
+                            <h3 class="car-title">Lamborghini Aventador SVJ</h3>
+                            <div class="car-specs">
+                                <span class="spec-item"><i data-lucide="gauge"></i> 640 HP</span>
+                                <span class="spec-item"><i data-lucide="zap"></i> 0-100: 2.9s</span>
+                                <span class="spec-item"><i data-lucide="calendar"></i> 2022</span>
+                            </div>
+                            <div class="car-footer">
+                                <div class="price">
+                                    <span class="amount">Rp 8.500.000</span>
+                                    <span class="period">/ hari</span>
+                                </div>
+                                <button class="btn btn-primary btn-sm btn-sewa"
+                                    data-car="Lamborghini Huracan EVO">Sewa</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Car 2 -->
+                    <div class="car-card fade-up delay-1">
+                        <div class="car-img-wrapper">
+                            <img src="assets/GT3 RS.jpeg" alt="Porsche 911 GT 3 RS" class="car-img">
+                        </div>
+                        <div class="car-content">
+                            <h3 class="car-title">Porsche 911 GT3 RS</h3>
+                            <div class="car-specs">
+                                <span class="spec-item"><i data-lucide="gauge"></i> 661 HP</span>
+                                <span class="spec-item"><i data-lucide="zap"></i> 0-100: 3.0s</span>
+                                <span class="spec-item"><i data-lucide="calendar"></i> 2021</span>
+                            </div>
+                            <div class="car-footer">
+                                <div class="price">
+                                    <span class="amount">Rp 9.000.000</span>
+                                    <span class="period">/ hari</span>
+                                </div>
+                                <button class="btn btn-primary btn-sm btn-sewa" data-car="Porsche 911 GT 3 RS">Sewa</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Car 3 -->
+                    <div class="car-card fade-up delay-2">
+                        <div class="car-img-wrapper">
+                            <img src="assets/db11.jpeg" alt="Aston Martin DB 11" class="car-img">
+                        </div>
+                        <div class="car-content">
+                            <h3 class="car-title">Aston Martin DB 11</h3>
+                            <div class="car-specs">
+                                <span class="spec-item"><i data-lucide="gauge"></i> 502 HP</span>
+                                <span class="spec-item"><i data-lucide="zap"></i> 0-100: 3.2s</span>
+                                <span class="spec-item"><i data-lucide="calendar"></i> 2023</span>
+                            </div>
+                            <div class="car-footer">
+                                <div class="price">
+                                    <span class="amount">Rp 6.500.000</span>
+                                    <span class="period">/ hari</span>
+                                </div>
+                                <button class="btn btn-primary btn-sm btn-sewa" data-car="Porsche 911 GT3">Sewa</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Car 4 -->
+                    <div class="car-card fade-up delay-3">
+                        <div class="car-img-wrapper">
+                            <img src="assets/720sjpeg.jpeg"
+                                alt="McLaren 720S" class="car-img">
+                        </div>
+                        <div class="car-content">
+                            <h3 class="car-title">McLaren 720S</h3>
+                            <div class="car-specs">
+                                <span class="spec-item"><i data-lucide="gauge"></i> 710 HP</span>
+                                <span class="spec-item"><i data-lucide="zap"></i> 0-100: 2.8s</span>
+                                <span class="spec-item"><i data-lucide="calendar"></i> 2022</span>
+                            </div>
+                            <div class="car-footer">
+                                <div class="price">
+                                    <span class="amount">Rp 10.000.000</span>
+                                    <span class="period">/ hari</span>
+                                </div>
+                                <button class="btn btn-primary btn-sm btn-sewa" data-car="McLaren 720S">Sewa</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Car 5 -->
+                    <div class="car-card fade-up">
+                        <div class="car-img-wrapper">
+                            <img src="assets/urus.jpeg"
+                                alt="Lamborghini Urus" class="car-img">
+                        </div>
+                        <div class="car-content">
+                            <h3 class="car-title">Lamborghini Urus</h3>
+                            <div class="car-specs">
+                                <span class="spec-item"><i data-lucide="gauge"></i> 759 HP</span>
+                                <span class="spec-item"><i data-lucide="zap"></i> 0-100: 2.8s</span>
+                                <span class="spec-item"><i data-lucide="calendar"></i> 2021</span>
+                            </div>
+                            <div class="car-footer">
+                                <div class="price">
+                                    <span class="amount">Rp 12.000.000</span>
+                                    <span class="period">/ hari</span>
+                                </div>
+                                <button class="btn btn-primary btn-sm btn-sewa" data-car="Lamborghini Urus">Sewa</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Car 6 -->
+                    <div class="car-card fade-up delay-1">
+                        <div class="car-img-wrapper">
+                            <img src="assets/purosangue.jpeg" alt="Ferrari Purosangue" class="car-img">
+                            <div class="car-badge">Eksklusif</div>
+                        </div>
+                        <div class="car-content">
+                            <h3 class="car-title">Ferrari Purosangue</h3>
+                            <div class="car-specs">
+                                <span class="spec-item"><i data-lucide="gauge"></i> 612 HP</span>
+                                <span class="spec-item"><i data-lucide="zap"></i> 0-100: 3.4s</span>
+                                <span class="spec-item"><i data-lucide="calendar"></i> 2023</span>
+                            </div>
+                            <div class="car-footer">
+                                <div class="price">
+                                    <span class="amount">Rp 7.500.000</span>
+                                    <span class="period">/ hari</span>
+                                </div>
+                                <button class="btn btn-primary btn-sm btn-sewa" data-car="Ferrari Purosangue">Sewa</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Car 7 -->
+                    <div class="car-card fade-up delay-2">
+                        <div class="car-img-wrapper">
+                            <img src="assets/taycan.jpeg" alt="Porsche Taycan Turbo S" class="car-img">
+                            <div class="car-badge">Listrik</div>
+                        </div>
+                        <div class="car-content">
+                            <h3 class="car-title">Porsche Taycan Turbo S</h3>
+                            <div class="car-specs">
+                                <span class="spec-item"><i data-lucide="gauge"></i> 750 HP</span>
+                                <span class="spec-item"><i data-lucide="zap"></i> 0-100: 2.6s</span>
+                                <span class="spec-item"><i data-lucide="calendar"></i> 2023</span>
+                            </div>
+                            <div class="car-footer">
+                                <div class="price">
+                                    <span class="amount">Rp 5.500.000</span>
+                                    <span class="period">/ hari</span>
+                                </div>
+                                <button class="btn btn-primary btn-sm btn-sewa"
+                                    data-car="Porsche Taycan Turbo S">Sewa</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Car 8 -->
+                    <div class="car-card fade-up delay-3">
+                        <div class="car-img-wrapper">
+                            <img src="assets/C8.jpeg" alt="Corvette C8" class="car-img">
+                        </div>
+                        <div class="car-content">
+                            <h3 class="car-title">Corvette C8</h3>
+                            <div class="car-specs">
+                                <span class="spec-item"><i data-lucide="gauge"></i> 503 HP</span>
+                                <span class="spec-item"><i data-lucide="zap"></i> 0-100: 4.0s</span>
+                                <span class="spec-item"><i data-lucide="calendar"></i> 2022</span>
+                            </div>
+                            <div class="car-footer">
+                                <div class="price">
+                                    <span class="amount">Rp 7.000.000</span>
+                                    <span class="period">/ hari</span>
+                                </div>
+                                <button class="btn btn-primary btn-sm btn-sewa" data-car="Corvette C8">Sewa</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="car-card fade-up delay-1">
+                        <div class="car-img-wrapper">
+                            <img src="assets/yangwang.jpeg" alt="BYD yangwang" class="car-img">
+                            <div class="car-badge">Listrik</div>
+                        </div>
+                        <div class="car-content">
+                            <h3 class="car-title">BYD yangwang</h3>
+                            <div class="car-specs">
+                                <span class="spec-item"><i data-lucide="gauge"></i> 661 HP</span>
+                                <span class="spec-item"><i data-lucide="zap"></i> 0-100: 3.0s</span>
+                                <span class="spec-item"><i data-lucide="calendar"></i> 2021</span>
+                            </div>
+                            <div class="car-footer">
+                                <div class="price">
+                                    <span class="amount">Rp 9.000.000</span>
+                                    <span class="period">/ hari</span>
+                                </div>
+                                <button class="btn btn-primary btn-sm btn-sewa" data-car="BYD yangwang">Sewa</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section-padding">
+            <div class="container about-container">
+                <div class="about-image fade-in">
+                    <img src="assets/p1.jpeg" alt="Driving in Bali" class="rounded-img shadow-lg">
+                    <div class="experience-badge">
+                        <span class="number">5+</span>
+                        <span class="text">Tahun<br>Pengalaman</span>
+                    </div>
+                </div>
+                <div class="about-content fade-up delay-1">
+                    <span class="subtitle">Tentang Kami</span>
+                    <h2>Mengagungkan Seni Berkendara di Bali</h2>
+                    <p class="lead">Anam Automobili lahir dari hasrat dan gairah terhadap otomotif kelas atas. Kami
+                        percaya bahwa Bali bukan sekadar destinasi liburan, melainkan kanvas yang sempurna untuk dihiasi
+                        dengan mahakarya otomotif terbaik.</p>
+                    <p>Beroperasi di jantung Denpasar, kami menyediakan akses eksklusif ke jajaran mobil sport paling
+                        prestisius di dunia. Dengan layanan bespoke yang dirancang khusus untuk memenuhi standar gaya
+                        hidup mewah Anda, kami hadir untuk membuat setiap detik liburan Anda menjadi luar biasa.</p>
+
+                    <ul class="about-list">
+                        <li><i data-lucide="check-circle"></i> Armada selalu diperbarui dengan model terbaru</li>
+                        <li><i data-lucide="check-circle"></i> Kebijakan privasi tingkat tinggi bagi pelanggan VVIP</li>
+                        <li><i data-lucide="check-circle"></i> Layanan supir profesional (Opsional)</li>
+                    </ul>
+
+                    <a href="#contact" class="btn btn-primary" style="margin-top: 2rem;">Hubungi Kami</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-banner">
+            <div class="cta-overlay"></div>
+            <div class="container cta-content text-center fade-in">
+                <h2>Siap Merasakan Adrenalin?</h2>
+                <p>Pesan kendaraan impian Anda hari ini dan jadikan perjalanan di Bali sebagai memori yang tak
+                    terlupakan.</p>
+                <div class="cta-buttons">
+                    <a href="https://wa.me/6281234567890" target="_blank" class="btn btn-gold btn-lg"><i
+                            data-lucide="message-circle"></i> Chat via WhatsApp</a>
+                    <a href="#catalog" class="btn btn-outline-white btn-lg">Lihat Katalog</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-container">
+            <div class="footer-col brand-col">
+                <a href="#" class="logo footer-logo">
+                    <span class="logo-bold">Anam</span> Automobili
+                </a>
+                <p>Penyedia layanan sewa supercar premium terkemuka di Denpasar, Bali. Mewujudkan impian berkendara
+                    ekstrim dengan fasilitas bintang lima.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                    <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>Tautan Cepat</h3>
+                <ul class="footer-links">
+                    <li><a href="#hero">Beranda</a></li>
+                    <li><a href="#catalog">Katalog Supercar</a></li>
+                    <li><a href="#about">Tentang Kami</a></li>
+                    <li><a href="#features">Keunggulan Layanan</a></li>
+                    <li><a href="#">Syarat & Ketentuan</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Hubungi Kami</h3>
+                <ul class="footer-contact">
+                    <li>
+                        <i data-lucide="map-pin"></i>
+                        <span>Jl. Sunset Road No. 88, Denpasar, Bali 80119, Indonesia</span>
+                    </li>
+                    <li>
+                        <i data-lucide="phone"></i>
+                        <span>+62 812-3456-7890</span>
+                    </li>
+                    <li>
+                        <i data-lucide="mail"></i>
+                        <span>booking@anamautomobili.com</span>
+                    </li>
+                    <li>
+                        <i data-lucide="clock"></i>
+                        <span>Senin - Minggu: Buka 24 Jam</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Anam Automobili. Hak Cipta Dilindungi Undang-Undang.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal Structure (Hidden by default) -->
+    <div class="modal-overlay" id="booking-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-car-title">Sewa Mobil</h3>
+                <button class="close-modal-btn" aria-label="Close modal"><i data-lucide="x"></i></button>
+            </div>
+            <div class="modal-body">
+                <p>Silakan tinggalkan detail kontak Anda untuk reservasi, tim kami akan segera menghubungi Anda dalam
+                    waktu 5 menit.</p>
+                <form class="booking-form" id="booking-form">
+                    <div class="form-group">
+                        <label for="name">Nama Lengkap</label>
+                        <input type="text" id="name" placeholder="Masukkan nama Anda" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Nomor WhatsApp</label>
+                        <input type="tel" id="phone" placeholder="+62 8xx xxxx xxxx" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Tanggal Sewa</label>
+                        <input type="date" id="date" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Kirim Permintaan Booking</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
